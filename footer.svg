@@ -1,0 +1,26 @@
+<svg width="900" height="150" viewBox="0 0 900 150" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono','Fira Code','Courier New',monospace">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="0.5" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0a0e14"/>
+    </linearGradient>
+    <linearGradient id="fneon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ff9c"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="fg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="2" y="2" width="896" height="146" rx="14" fill="url(#fbg)" stroke="#1f2630" stroke-width="1.2"/>
+
+  <!-- waveform / heartbeat -->
+  <polyline points="40,80 120,80 150,45 185,115 220,80 320,80 350,60 385,100 420,80 860,80"
+    fill="none" stroke="url(#fneon)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.85" filter="url(#fg)">
+    <animate attributeName="stroke-dasharray" values="0,2000;2000,0" dur="3s" repeatCount="indefinite"/>
+  </polyline>
+
+  <text x="450" y="120" text-anchor="middle" font-size="14" fill="#8b949e">
+    <tspan fill="#00ff9c">$</tspan> echo <tspan fill="#c9d1d9">"build fast, break nothing, secure everything"</tspan>
+    <tspan fill="#00ff9c">_</tspan>
+    <animate attributeName="opacity" values="1;1;0.5;1" dur="2s" repeatCount="indefinite"/>
+  </text>
+</svg>

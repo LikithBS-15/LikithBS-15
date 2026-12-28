@@ -1,0 +1,61 @@
+<svg width="900" height="330" viewBox="0 0 900 330" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono','Fira Code','Courier New',monospace">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0a0e14"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff9c"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="acc2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#7c6cff"/></linearGradient>
+    <linearGradient id="acc3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5f56"/><stop offset="1" stop-color="#ffbd2e"/></linearGradient>
+    <linearGradient id="acc4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39d353"/><stop offset="1" stop-color="#00ff9c"/></linearGradient>
+    <filter id="g2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <text x="12" y="26" font-size="16" fill="#8b949e"><tspan fill="#00ff9c">▚</tspan> featured builds <tspan fill="#30363d">———————————————————————————————————————————————</tspan></text>
+
+  <!-- card template -->
+  <!-- Card 1: Reef -->
+  <g transform="translate(12,46)" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.5s" fill="freeze"/>
+    <rect width="430" height="128" rx="12" fill="url(#cbg)" stroke="#1f2630" stroke-width="1.2"/>
+    <rect width="5" height="128" rx="2.5" fill="url(#acc1)"/>
+    <text x="22" y="34" font-size="19" font-weight="700" fill="#e6edf3">🪸 Reef</text>
+    <text x="408" y="32" text-anchor="end" font-size="11" fill="#ffbd2e">🏆 NVIDIA DGX Spark</text>
+    <text x="22" y="60" font-size="12.5" fill="#8b949e">Runtime security for AI agents —</text>
+    <text x="22" y="78" font-size="12.5" fill="#8b949e">watches what agents actually do, live.</text>
+    <text x="22" y="108" font-size="11" fill="#22d3ee">Python · LLM · agent-security · MCP</text>
+  </g>
+
+  <!-- Card 2: SkillStreak AI -->
+  <g transform="translate(458,46)" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.5s" fill="freeze"/>
+    <rect width="430" height="128" rx="12" fill="url(#cbg)" stroke="#1f2630" stroke-width="1.2"/>
+    <rect width="5" height="128" rx="2.5" fill="url(#acc2)"/>
+    <text x="22" y="34" font-size="19" font-weight="700" fill="#e6edf3">⚡ SkillStreak AI</text>
+    <text x="22" y="60" font-size="12.5" fill="#8b949e">AI learning companion that turns goals</text>
+    <text x="22" y="78" font-size="12.5" fill="#8b949e">into adaptive daily skill streaks.</text>
+    <text x="22" y="108" font-size="11" fill="#22d3ee">Next.js · LLM · RAG · PostgreSQL</text>
+  </g>
+
+  <!-- Card 3: MalwareShield -->
+  <g transform="translate(12,186)" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.5s" fill="freeze"/>
+    <rect width="430" height="128" rx="12" fill="url(#cbg)" stroke="#1f2630" stroke-width="1.2"/>
+    <rect width="5" height="128" rx="2.5" fill="url(#acc3)"/>
+    <text x="22" y="34" font-size="19" font-weight="700" fill="#e6edf3">🛡️ MalwareShield</text>
+    <text x="22" y="60" font-size="12.5" fill="#8b949e">ML-driven malware detection that flags</text>
+    <text x="22" y="78" font-size="12.5" fill="#8b949e">malicious binaries before they run.</text>
+    <text x="22" y="108" font-size="11" fill="#22d3ee">Python · ML · threat-detection · security</text>
+  </g>
+
+  <!-- Card 4: SOC Automation Lab -->
+  <g transform="translate(458,186)" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.1s" dur="0.5s" fill="freeze"/>
+    <rect width="430" height="128" rx="12" fill="url(#cbg)" stroke="#1f2630" stroke-width="1.2"/>
+    <rect width="5" height="128" rx="2.5" fill="url(#acc4)"/>
+    <text x="22" y="34" font-size="19" font-weight="700" fill="#e6edf3">📡 SOC Automation Lab</text>
+    <text x="22" y="60" font-size="12.5" fill="#8b949e">End-to-end blue-team pipeline: detect,</text>
+    <text x="22" y="78" font-size="12.5" fill="#8b949e">alert and auto-respond to threats.</text>
+    <text x="22" y="108" font-size="11" fill="#22d3ee">Wazuh · TheHive · Shuffle · SOAR</text>
+  </g>
+</svg>
