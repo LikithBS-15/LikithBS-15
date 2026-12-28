@@ -70,16 +70,20 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LikithBS-15&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=22d3ee&text_color=c9d1d9" alt="stats"/>
-<img height="165" src="https://streak-stats.demolab.com?user=LikithBS-15&hide_border=true&background=0D1117&stroke=1f2630&ring=00FF9C&fire=22D3EE&currStreakLabel=00FF9C&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dayLabels=8b949e" alt="streak"/>
-
-<br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LikithBS-15&layout=compact&hide_border=true&langs_count=10&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" alt="top langs"/>
+<img src="https://streak-stats.demolab.com?user=LikithBS-15&hide_border=true&background=0D1117&stroke=1f2630&ring=00FF9C&fire=22D3EE&currStreakLabel=00FF9C&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dayLabels=8b949e" alt="streak"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=LikithBS-15&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="trophies"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LikithBS-15&theme=github_dark" alt="stats"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LikithBS-15&theme=github_dark" alt="languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LikithBS-15&theme=github_dark" alt="most used language"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LikithBS-15&theme=github_dark&utcOffset=5.5" alt="productive time"/>
 
 </div>
 
