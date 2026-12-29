@@ -70,10 +70,6 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=LikithBS-15&hide_border=true&background=0D1117&stroke=1f2630&ring=22D3EE&fire=FF2FB3&currStreakLabel=22D3EE&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dayLabels=8b949e" alt="streak"/>
-
-<br/><br/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LikithBS-15&theme=radical" alt="stats"/>
 
 <br/>
@@ -84,21 +80,6 @@
 <br/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LikithBS-15&theme=radical&utcOffset=5.5" alt="productive time"/>
-
-</div>
-
-<br/>
-
-## `▚` contribution matrix
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LikithBS-15&bg_color=0d1117&color=6ef0ff&line=ff2fb3&point=ffffff&area=true&hide_border=true" alt="activity graph"/>
-
-<br/>
-
-<!-- Self-animating contribution snake (needs the GitHub Action — see SETUP) -->
-<img src="https://raw.githubusercontent.com/LikithBS-15/LikithBS-15/output/snake.svg" alt="snake"/>
 
 </div>
 
