@@ -5,22 +5,22 @@
 
 <div align="center">
 
-<img src="./scene.svg" width="100%" alt="Likith B S — AI Security Lab"/>
+<img src="./room.svg" width="100%" alt="Likith B S — AI Security Lab"/>
 
 <br/>
 
 <!-- rotating typing line (live, no setup needed) -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=Final-year+CS+%E2%80%A2+IoT+%26+Cyber+Security;I+build+and+secure+autonomous+AI+agents;RAG+%E2%80%A2+LLM+systems+%E2%80%A2+MCP+%E2%80%A2+red-team+tooling;I+run+local+LLMs+on+my+own+NVIDIA+DGX+Spark" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=46E0C8&center=true&vCenter=true&width=900&lines=Final-year+CS+%E2%80%A2+IoT+%26+Cyber+Security;I+build+and+secure+autonomous+AI+agents;RAG+%E2%80%A2+LLM+systems+%E2%80%A2+MCP+%E2%80%A2+red-team+tooling;I+run+local+LLMs+on+my+own+NVIDIA+DGX+Spark" alt="typing"/>
 
 <br/><br/>
 
 <!-- social -->
-<a href="https://www.linkedin.com/in/likith-b-s-a634912a6/"><img src="https://img.shields.io/badge/LinkedIn-0a0e14?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
-<a href="https://github.com/LikithBS-15"><img src="https://img.shields.io/badge/GitHub-0a0e14?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/likith-b-s-a634912a6/"><img src="https://img.shields.io/badge/LinkedIn-241a44?style=for-the-badge&logo=linkedin&logoColor=46e0c8" alt="LinkedIn"/></a>
+<a href="https://github.com/LikithBS-15"><img src="https://img.shields.io/badge/GitHub-241a44?style=for-the-badge&logo=github&logoColor=46e0c8" alt="GitHub"/></a>
 <!-- Optional: uncomment to show email publicly
 <a href="mailto:__EMAIL__"><img src="https://img.shields.io/badge/Email-0a0e14?style=for-the-badge&logo=gmail&logoColor=ff5f56" alt="Email"/></a>
 -->
-<img src="https://komarev.com/ghpvc/?username=LikithBS-15&color=ff2fb3&style=for-the-badge&label=VISITORS" alt="visitors"/>
+<img src="https://komarev.com/ghpvc/?username=LikithBS-15&color=ff5fb0&style=for-the-badge&label=VISITORS" alt="visitors"/>
 
 </div>
 
@@ -70,16 +70,16 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LikithBS-15&theme=radical" alt="stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LikithBS-15&theme=dracula" alt="stats"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LikithBS-15&theme=radical" alt="languages"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LikithBS-15&theme=radical" alt="most used language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LikithBS-15&theme=dracula" alt="languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LikithBS-15&theme=dracula" alt="most used language"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LikithBS-15&theme=radical&utcOffset=5.5" alt="productive time"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LikithBS-15&theme=dracula&utcOffset=5.5" alt="productive time"/>
 
 </div>
 

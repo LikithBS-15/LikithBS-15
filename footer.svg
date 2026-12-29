@@ -1,23 +1,23 @@
 <svg width="920" height="140" viewBox="0 0 920 140" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono','Courier New',monospace">
   <defs>
     <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#070d18"/><stop offset="0.5" stop-color="#0b1726"/><stop offset="1" stop-color="#070d18"/>
+      <stop offset="0" stop-color="#1b1338"/><stop offset="0.5" stop-color="#241a44"/><stop offset="1" stop-color="#1b1338"/>
     </linearGradient>
     <linearGradient id="fwave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#6ef0ff"/><stop offset="1" stop-color="#ff2fb3"/>
+      <stop offset="0" stop-color="#46e0c8"/><stop offset="0.5" stop-color="#7af0db"/><stop offset="1" stop-color="#ff5fb0"/>
     </linearGradient>
     <filter id="fg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect x="2" y="2" width="916" height="136" rx="14" fill="url(#fbg)" stroke="#1d3147" stroke-width="1.2"/>
+  <rect x="2" y="2" width="916" height="136" rx="14" fill="url(#fbg)" stroke="#3a2c66" stroke-width="1.2"/>
 
   <polyline points="40,74 130,74 160,42 196,108 232,74 330,74 360,56 396,94 432,74 530,74 560,40 596,100 632,74 880,74"
     fill="none" stroke="url(#fwave)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.9" filter="url(#fg)">
     <animate attributeName="stroke-dasharray" values="0,1600;1600,0" dur="3.2s" repeatCount="indefinite"/>
   </polyline>
 
-  <text x="460" y="116" text-anchor="middle" font-size="14" fill="#7d94a8">
-    <tspan fill="#22d3ee">$</tspan> echo <tspan fill="#cfe9f5">"build fast, break nothing, secure everything"</tspan>
-    <tspan fill="#ff2fb3">_</tspan>
+  <text x="460" y="116" text-anchor="middle" font-size="14" fill="#9a89c0">
+    <tspan fill="#46e0c8">$</tspan> echo <tspan fill="#eafcff">"build fast, break nothing, secure everything"</tspan>
+    <tspan fill="#ff5fb0">_</tspan>
     <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite"/>
   </text>
 </svg>
