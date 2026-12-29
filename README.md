@@ -10,17 +10,17 @@
 <br/>
 
 <!-- rotating typing line (live, no setup needed) -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=00FF9C&center=true&vCenter=true&width=900&lines=Final-year+CS+%E2%80%A2+IoT+%26+Cyber+Security;I+build+and+secure+autonomous+AI+agents;RAG+%E2%80%A2+LLM+systems+%E2%80%A2+MCP+%E2%80%A2+red-team+tooling;I+run+local+LLMs+on+my+own+NVIDIA+DGX+Spark" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=900&lines=Final-year+CS+%E2%80%A2+IoT+%26+Cyber+Security;I+build+and+secure+autonomous+AI+agents;RAG+%E2%80%A2+LLM+systems+%E2%80%A2+MCP+%E2%80%A2+red-team+tooling;I+run+local+LLMs+on+my+own+NVIDIA+DGX+Spark" alt="typing"/>
 
 <br/><br/>
 
 <!-- social -->
 <a href="https://www.linkedin.com/in/likith-b-s-a634912a6/"><img src="https://img.shields.io/badge/LinkedIn-0a0e14?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"/></a>
-<a href="https://github.com/LikithBS-15"><img src="https://img.shields.io/badge/GitHub-0a0e14?style=for-the-badge&logo=github&logoColor=00ff9c" alt="GitHub"/></a>
+<a href="https://github.com/LikithBS-15"><img src="https://img.shields.io/badge/GitHub-0a0e14?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub"/></a>
 <!-- Optional: uncomment to show email publicly
 <a href="mailto:__EMAIL__"><img src="https://img.shields.io/badge/Email-0a0e14?style=for-the-badge&logo=gmail&logoColor=ff5f56" alt="Email"/></a>
 -->
-<img src="https://komarev.com/ghpvc/?username=LikithBS-15&color=00ff9c&style=for-the-badge&label=VISITORS" alt="visitors"/>
+<img src="https://komarev.com/ghpvc/?username=LikithBS-15&color=ff2fb3&style=for-the-badge&label=VISITORS" alt="visitors"/>
 
 </div>
 
@@ -70,20 +70,20 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=LikithBS-15&hide_border=true&background=0D1117&stroke=1f2630&ring=00FF9C&fire=22D3EE&currStreakLabel=00FF9C&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dayLabels=8b949e" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=LikithBS-15&hide_border=true&background=0D1117&stroke=1f2630&ring=22D3EE&fire=FF2FB3&currStreakLabel=22D3EE&sideLabels=c9d1d9&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dayLabels=8b949e" alt="streak"/>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LikithBS-15&theme=github_dark" alt="stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LikithBS-15&theme=radical" alt="stats"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LikithBS-15&theme=github_dark" alt="languages"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LikithBS-15&theme=github_dark" alt="most used language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LikithBS-15&theme=radical" alt="languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LikithBS-15&theme=radical" alt="most used language"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LikithBS-15&theme=github_dark&utcOffset=5.5" alt="productive time"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=LikithBS-15&theme=radical&utcOffset=5.5" alt="productive time"/>
 
 </div>
 
@@ -93,7 +93,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LikithBS-15&bg_color=0d1117&color=00ff9c&line=22d3ee&point=ffffff&area=true&hide_border=true" alt="activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LikithBS-15&bg_color=0d1117&color=6ef0ff&line=ff2fb3&point=ffffff&area=true&hide_border=true" alt="activity graph"/>
 
 <br/>
 
