@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Likith B S — AI Security Engineer"/>
+<img src="./scene.svg" width="100%" alt="Likith B S — AI Security Lab"/>
 
 <br/>
 
